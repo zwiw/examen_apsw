@@ -9,12 +9,12 @@
 
 ## Eroarea 2
 
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
+- Pași de reproducere și date folosite: scriu „permis”, aleg „Transport” și apăs „Resetează”.
+- Rezultat observat: textul se șterge, dar categoria „Transport” rămâne selectată.
+- Rezultat așteptat: căutare goală, „Toate categoriile” și 6 rezultate.
+- Fișier, componentă și cauză: src/Catalog.jsx, Catalog; funcția reset nu reseta starea category.
+- Modificare efectuată: am adăugat setCategory('') în reset.
+- Retestare și rezultat: apar „Toate categoriile” și „Rezultate (6)”.
 
 ## Eroarea 3
 
